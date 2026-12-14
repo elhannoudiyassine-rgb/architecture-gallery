@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>World Architecture Gallery</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/gallery.js"></script>
+</head>
+<body>
+  <header>
+    <h1>World Architecture Gallery</h1>
+    <p>Hover over or tab to a photo to see it in the preview box.</p>
+  </header>
+
+  <main>
+    <div id="image" aria-live="polite">Hover over an image below to display here.</div>
+
+    <section class="gallery" aria-label="Photo thumbnails">
+      <figure>
+        <img class="preview" src="https://commons.wikimedia.org/wiki/Special:FilePath/Tour_Eiffel_Wikimedia_Commons.jpg?width=600"
+          alt="Eiffel Tower's iron lattice rising above the Champ de Mars on a clear Paris day"
+          onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <figcaption>Eiffel Tower, Paris</figcaption>
+      </figure>
+      <figure>
+        <img class="preview" src="https://commons.wikimedia.org/wiki/Special:FilePath/Taj_Mahal_(Edited).jpeg?width=600"
+          alt="White marble Taj Mahal mausoleum reflected in its long garden pool in Agra"
+          onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <figcaption>Taj Mahal, Agra</figcaption>
+      </figure>
+      <figure>
+        <img class="preview" src="https://commons.wikimedia.org/wiki/Special:FilePath/Colosseo_2020.jpg?width=600"
+          alt="Ancient stone arches of the Roman Colosseum standing against a bright blue sky"
+          onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <figcaption>Colosseum, Rome</figcaption>
+      </figure>
+      <figure>
+        <img class="preview" src="https://commons.wikimedia.org/wiki/Special:FilePath/Sagrada_Familia_01.jpg?width=600"
+          alt="Ornate carved spires of Gaudi's Sagrada Familia basilica towering over Barcelona streets"
+          onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <figcaption>Sagrada Familia, Barcelona</figcaption>
+      </figure>
+      <figure>
+        <img class="preview" src="https://commons.wikimedia.org/wiki/Special:FilePath/Empire_State_Building_(aerial_view).jpg?width=600"
+          alt="Aerial view of the Art Deco Empire State Building above dense Manhattan blocks"
+          onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <figcaption>Empire State Building, New York</figcaption>
+      </figure>
+      <figure>
+        <img class="preview" src="https://commons.wikimedia.org/wiki/Special:FilePath/Sydney_Australia._(21339175489).jpg?width=600"
+          alt="Sydney Opera House white sail shaped roofs beside the harbour and city skyline"
+          onmouseover="upDate(this)" onmouseleave="unDo()" onfocus="upDate(this)" onblur="unDo()">
+        <figcaption>Sydney Opera House, Sydney</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer>
+    <p>Photos from Wikimedia Commons. Built for a web accessibility assignment.</p>
+  </footer>
+</body>
+</html>
